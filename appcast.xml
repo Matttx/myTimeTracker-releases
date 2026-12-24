@@ -3,6 +3,23 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.3.0</title>
+            <pubDate>Thu, 24 Dec 2026 01:45:40 +0100</pubDate>
+            <sparkle:version>202612240144</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.3.0</h2>
+<ul>
+  <li><strong>Historique</strong> : retrouvez vos déclarations sur une sous-tâche (⇧⌘H) et supprimez-les de Jira.</li>
+  <li><strong>Tableau de bord</strong> : une carte par tâche, y compris celles d'un collègue où une sous-tâche est à vous.</li>
+  <li><strong>Détail d'une tâche</strong> : une sous-tâche dépliée à la fois, avec « Noter du temps » et « Ouvrir dans Jira ».</li>
+  <li>L'arc de la journée s'agrandit avec la fenêtre.</li>
+  <li>Nouvelle icône.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.3.0/myTimeTracker-0.3.0.zip" length="3794347" type="application/octet-stream" sparkle:edSignature="l9hrpOpV0gNzvXfweiaHSsIBf+TnyTrkXpXYzTVG8+Dbzc5mMxoG4qg7oZH4fw+CdAvYfJej5z+8oUYD4JGSDw=="/>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Thu, 24 Dec 2026 00:33:26 +0100</pubDate>
             <sparkle:version>202612240032</sparkle:version>
