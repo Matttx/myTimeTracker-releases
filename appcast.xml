@@ -3,6 +3,20 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.7.2</title>
+            <pubDate>Thu, 24 Dec 2026 16:02:41 +0100</pubDate>
+            <sparkle:version>202612241602</sparkle:version>
+            <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.7.2</h2>
+<ul>
+  <li><strong>Semaine</strong> : des cartes plus aérées et plus faciles à lire, et des ombres qui ne sont plus coupées sur les côtés.</li>
+  <li><strong>Temps</strong> : le bouton du jour se remplit du bleu au vert, puis devient plein quand la journée est complète.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.2/myTimeTracker-0.7.2.zip" length="4181110" type="application/octet-stream" sparkle:edSignature="9XM2/i7FCRLLX892vLpO/4XtT8Nhj9JW8QzT96GFbnhH28g1LCKjVXbP0yHCvsLRA67JfPYULEzk98RfL96rBg=="/>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Thu, 24 Dec 2026 15:52:40 +0100</pubDate>
             <sparkle:version>202612241552</sparkle:version>
@@ -30,20 +44,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.0/myTimeTracker-0.7.0.zip" length="4154563" type="application/octet-stream" sparkle:edSignature="u1qr4Jfm30us1Oq/329VHFHzVWuPFsQtRXZ2C5PhiTOHoruohpJp6LQDy26RKFXndg4NCqx57BE/TmX6ZJOgAw=="/>
-        </item>
-        <item>
-            <title>0.6.1</title>
-            <pubDate>Thu, 24 Dec 2026 15:26:55 +0100</pubDate>
-            <sparkle:version>202612241526</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>myTimeTracker 0.6.1</h2>
-<ul>
-  <li><strong>Estimation d'une tâche</strong> : c'est maintenant la somme des estimations de ses sous-tâches. Une sous-tâche sans estimation n'affiche plus celle de sa tâche.</li>
-  <li><strong>Colonnes</strong> : un peu d'espace entre le titre et la première carte.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.6.1/myTimeTracker-0.6.1.zip" length="4011986" type="application/octet-stream" sparkle:edSignature="hT8FgWEQSljuTArN6uwddOntH3vqaGBFueclOtiCaAsCelroz8UYFuEIRr27mY0deX75C60acB+44tOwWFFrBw=="/>
         </item>
     </channel>
 </rss>
