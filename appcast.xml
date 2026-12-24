@@ -3,6 +3,19 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Thu, 24 Dec 2026 08:30:13 +0100</pubDate>
+            <sparkle:version>202612240828</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.3.1</h2>
+<ul>
+  <li>Corrige le plantage au lancement de la 0.3.0.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.3.1/myTimeTracker-0.3.1.zip" length="3794518" type="application/octet-stream" sparkle:edSignature="dH2qJmQ7qKV/0Hy2EcjSTQujuEIcI8FVJ13NjXsD3fbpRTIj1QfeQ6/v5ubS1MxSUlDWVpULaSWwoN/i9UyqDQ=="/>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Thu, 24 Dec 2026 01:45:40 +0100</pubDate>
             <sparkle:version>202612240144</sparkle:version>
