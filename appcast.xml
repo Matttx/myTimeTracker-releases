@@ -3,6 +3,21 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.4.1</title>
+            <pubDate>Thu, 24 Dec 2026 09:30:40 +0100</pubDate>
+            <sparkle:version>202612240930</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.4.1</h2>
+<ul>
+  <li><strong>Tableau Jira</strong> : limitez « Mes tâches » à un tableau, dans les réglages (⌘,).</li>
+  <li><strong>Versions</strong> : une tâche dont le ticket parent est à un collègue apparaît maintenant dans la bonne version.</li>
+  <li><strong>Déclaration refusée</strong> : l'app affiche la réponse de Timetracker, même dans un format inconnu.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.4.1/myTimeTracker-0.4.1.zip" length="3848294" type="application/octet-stream" sparkle:edSignature="NaKO464gXjdBM3y+79a4OU2a5O3924+2C1qiMg8V36acY1142FTWuTIa17JK9p7EjxxA0QdBcDYvC8Asuu8gDg=="/>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Thu, 24 Dec 2026 09:12:16 +0100</pubDate>
             <sparkle:version>202612240911</sparkle:version>
@@ -29,23 +44,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.3.1/myTimeTracker-0.3.1.zip" length="3794518" type="application/octet-stream" sparkle:edSignature="dH2qJmQ7qKV/0Hy2EcjSTQujuEIcI8FVJ13NjXsD3fbpRTIj1QfeQ6/v5ubS1MxSUlDWVpULaSWwoN/i9UyqDQ=="/>
-        </item>
-        <item>
-            <title>0.3.0</title>
-            <pubDate>Thu, 24 Dec 2026 01:45:40 +0100</pubDate>
-            <sparkle:version>202612240144</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>myTimeTracker 0.3.0</h2>
-<ul>
-  <li><strong>Historique</strong> : retrouvez vos déclarations sur une sous-tâche (⇧⌘H) et supprimez-les de Jira.</li>
-  <li><strong>Tableau de bord</strong> : une carte par tâche, y compris celles d'un collègue où une sous-tâche est à vous.</li>
-  <li><strong>Détail d'une tâche</strong> : une sous-tâche dépliée à la fois, avec « Noter du temps » et « Ouvrir dans Jira ».</li>
-  <li>L'arc de la journée s'agrandit avec la fenêtre.</li>
-  <li>Nouvelle icône.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.3.0/myTimeTracker-0.3.0.zip" length="3794347" type="application/octet-stream" sparkle:edSignature="l9hrpOpV0gNzvXfweiaHSsIBf+TnyTrkXpXYzTVG8+Dbzc5mMxoG4qg7oZH4fw+CdAvYfJej5z+8oUYD4JGSDw=="/>
         </item>
     </channel>
 </rss>
