@@ -3,6 +3,21 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.5.1</title>
+            <pubDate>Thu, 24 Dec 2026 14:37:05 +0100</pubDate>
+            <sparkle:version>202612241436</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.5.1</h2>
+<ul>
+  <li><strong>Onglets</strong> : le texte ne saute plus en passant de « Mes tâches » à « Temps ».</li>
+  <li><strong>Détail d'une tâche</strong> : les onglets, l'actualisation et le compte restent affichés.</li>
+  <li><strong>Colonnes</strong> : les ombres des cartes ne sont plus coupées sur les côtés.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.5.1/myTimeTracker-0.5.1.zip" length="3948513" type="application/octet-stream" sparkle:edSignature="apgiyuRx/fJgmRGiSXLmub8qiIhGOOrZDaOpgBYjNT8lSjEvWtXjq+39A0LurZd0ftU2/P689GyCQoS85E7xAg=="/>
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Thu, 24 Dec 2026 14:06:47 +0100</pubDate>
             <sparkle:version>202612241406</sparkle:version>
@@ -32,21 +47,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.4.3/myTimeTracker-0.4.3.zip" length="3904114" type="application/octet-stream" sparkle:edSignature="j0nZZ3Z4m5ZvrrF4YlViPJwxmtEp+sVWMyzhpei3rPjFzJsvXa1wMYbjEOqltnJHjDm+sq8qxUzwiN48QJWSBg=="/>
-        </item>
-        <item>
-            <title>0.4.2</title>
-            <pubDate>Thu, 24 Dec 2026 09:58:24 +0100</pubDate>
-            <sparkle:version>202612240958</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>myTimeTracker 0.4.2</h2>
-<ul>
-  <li><strong>Swimlanes</strong> : « Mes tâches » reprend celles du tableau Jira choisi dans les réglages (⌘,), relues à chaque actualisation.</li>
-  <li><strong>Liste de secours</strong> : si Jira ne donne pas les swimlanes, vous pouvez coller leurs filtres dans les réglages.</li>
-  <li><strong>Déclaration refusée</strong> : l'app vous renvoie vers les réglages quand le format de l'heure ou de la date est en cause.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.4.2/myTimeTracker-0.4.2.zip" length="3886774" type="application/octet-stream" sparkle:edSignature="PwB2sajzxUWWL8S7Sw1wERpujNiYJMMpEvmAv+OEMmGR8gfIpS0ldt/ZnDSLsJGfVbWsh2XwRPeN1mYj1IYIDg=="/>
         </item>
     </channel>
 </rss>
