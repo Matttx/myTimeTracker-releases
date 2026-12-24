@@ -3,6 +3,19 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.7.3</title>
+            <pubDate>Thu, 24 Dec 2026 16:08:18 +0100</pubDate>
+            <sparkle:version>202612241607</sparkle:version>
+            <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.7.3</h2>
+<ul>
+  <li><strong>Semaine</strong> : la durée s'aligne sur le nom de la sous-tâche, et l'écart est le même entre les colonnes et entre les cartes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.3/myTimeTracker-0.7.3.zip" length="4180979" type="application/octet-stream" sparkle:edSignature="THCpKhpjP5sFuu/7TucP7ZW9z/gJ2HV42yaUe5REkcIsdqHwaD+tGOW5usJ1Q2Eopk28T7rgOXj0ZPKC+romDQ=="/>
+        </item>
+        <item>
             <title>0.7.2</title>
             <pubDate>Thu, 24 Dec 2026 16:02:41 +0100</pubDate>
             <sparkle:version>202612241602</sparkle:version>
@@ -29,21 +42,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.1/myTimeTracker-0.7.1.zip" length="4177080" type="application/octet-stream" sparkle:edSignature="Lrs9QQ8/DqRDHgfmyx/awnnm4GWm9h1kIDcExZleWcDkY9fKG95n9VWphDnznathtk9eQOh15FNEDuA16yUUCQ=="/>
-        </item>
-        <item>
-            <title>0.7.0</title>
-            <pubDate>Thu, 24 Dec 2026 15:42:40 +0100</pubDate>
-            <sparkle:version>202612241542</sparkle:version>
-            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>myTimeTracker 0.7.0</h2>
-<ul>
-  <li><strong>Semaine</strong> (⌘3) : toutes tes déclarations, jour par jour, par tâche et sous-tâche. Les jours incomplets indiquent ce qu'il manque, et « Noter du temps » ouvre la déclaration à la bonne date.</li>
-  <li><strong>Temps</strong> : le bouton du jour se remplit selon le temps déjà déclaré ce jour-là.</li>
-  <li><strong>Barre latérale</strong> : les tâches sont présentées en cartes, plus compactes.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.0/myTimeTracker-0.7.0.zip" length="4154563" type="application/octet-stream" sparkle:edSignature="u1qr4Jfm30us1Oq/329VHFHzVWuPFsQtRXZ2C5PhiTOHoruohpJp6LQDy26RKFXndg4NCqx57BE/TmX6ZJOgAw=="/>
         </item>
     </channel>
 </rss>
