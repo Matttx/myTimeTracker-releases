@@ -3,6 +3,21 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.4.0</title>
+            <pubDate>Thu, 24 Dec 2026 09:12:16 +0100</pubDate>
+            <sparkle:version>202612240911</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.4.0</h2>
+<ul>
+  <li><strong>Connexion en entreprise</strong> : corrige l'erreur TLS avec certains serveurs Jira ou derrière un proxy.</li>
+  <li><strong>Certificat non reconnu</strong> : l'écran de connexion affiche son empreinte et vous permet de l'approuver, pour votre serveur Jira uniquement.</li>
+  <li>Message plus précis quand la connexion sécurisée échoue.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.4.0/myTimeTracker-0.4.0.zip" length="3823009" type="application/octet-stream" sparkle:edSignature="nCswkdNht8+IKXSfwWlNpZfIUwgQckOcr8XfHnSBsogkofBx9Aq15PGF23/rfvHN4k1OVWmiLG4nrwcOvnq0DA=="/>
+        </item>
+        <item>
             <title>0.3.1</title>
             <pubDate>Thu, 24 Dec 2026 08:30:13 +0100</pubDate>
             <sparkle:version>202612240828</sparkle:version>
@@ -31,14 +46,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.3.0/myTimeTracker-0.3.0.zip" length="3794347" type="application/octet-stream" sparkle:edSignature="l9hrpOpV0gNzvXfweiaHSsIBf+TnyTrkXpXYzTVG8+Dbzc5mMxoG4qg7oZH4fw+CdAvYfJej5z+8oUYD4JGSDw=="/>
-        </item>
-        <item>
-            <title>0.2.0</title>
-            <pubDate>Thu, 24 Dec 2026 00:33:26 +0100</pubDate>
-            <sparkle:version>202612240032</sparkle:version>
-            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.2.0/myTimeTracker-0.2.0.zip" length="1705551" type="application/octet-stream" sparkle:edSignature="E1keJJWpKRlfCTOFbkC5oo0aMK5GPGL7v0FJWl8b7KJ2FW8p7LeJrApTZCkj66bHRWdy0yrH6U7MvGgVacnxDg=="/>
         </item>
     </channel>
 </rss>
