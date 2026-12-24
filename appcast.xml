@@ -3,6 +3,19 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Thu, 24 Dec 2026 15:16:16 +0100</pubDate>
+            <sparkle:version>202612241515</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+<li>Ticket partagé : un bouton dans la barre d'outils (⇧⌘G) liste les sous-tâches du ticket commun à l'équipe (réunions, support, absences…) pour y déclarer du temps. Il n'apparaît pas dans « Mes tâches ».</li>
+<li>Ce ticket se choisit dans Réglages › Tableau, par son identifiant ou son adresse. Ses sous-tâches n'ont pas besoin d'estimation.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.6.0/myTimeTracker-0.6.0.zip" length="4010856" type="application/octet-stream" sparkle:edSignature="BKgBNg+6gqv5ZkfzNcdlK/OHAFz6TzpLZPUugr5IZls2X2UTzQXf/BAA8LNZXy8dJeMTqMZ1AhvBMWp3UrcTDQ=="/>
+        </item>
+        <item>
             <title>0.5.1</title>
             <pubDate>Thu, 24 Dec 2026 14:37:05 +0100</pubDate>
             <sparkle:version>202612241436</sparkle:version>
@@ -33,20 +46,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.5.0/myTimeTracker-0.5.0.zip" length="3944037" type="application/octet-stream" sparkle:edSignature="aa1ndP16D1FhymhjrQkaPvG+eM/CEquHssrY4vdVQu1CBCZ21z8vPBzRg6yKZKg7x8s6z1rEey1S4DZRx/k/AQ=="/>
-        </item>
-        <item>
-            <title>0.4.3</title>
-            <pubDate>Thu, 24 Dec 2026 11:25:56 +0100</pubDate>
-            <sparkle:version>202612241125</sparkle:version>
-            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>myTimeTracker 0.4.3</h2>
-<ul>
-  <li><strong>Mois en français</strong> : si votre Jira écrit <code>24/déc./26</code>, choisissez « Français (déc.) » dans les réglages (⌘,) › Déclaration, avec <code>dd/MMM/yy</code> comme format de date.</li>
-  <li><strong>Réglages en onglets</strong> : Tableau, Déclaration, GitHub et Mises à jour.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.4.3/myTimeTracker-0.4.3.zip" length="3904114" type="application/octet-stream" sparkle:edSignature="j0nZZ3Z4m5ZvrrF4YlViPJwxmtEp+sVWMyzhpei3rPjFzJsvXa1wMYbjEOqltnJHjDm+sq8qxUzwiN48QJWSBg=="/>
         </item>
     </channel>
 </rss>
