@@ -3,6 +3,20 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.6.1</title>
+            <pubDate>Thu, 24 Dec 2026 15:26:55 +0100</pubDate>
+            <sparkle:version>202612241526</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.6.1</h2>
+<ul>
+  <li><strong>Estimation d'une tâche</strong> : c'est maintenant la somme des estimations de ses sous-tâches. Une sous-tâche sans estimation n'affiche plus celle de sa tâche.</li>
+  <li><strong>Colonnes</strong> : un peu d'espace entre le titre et la première carte.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.6.1/myTimeTracker-0.6.1.zip" length="4011986" type="application/octet-stream" sparkle:edSignature="hT8FgWEQSljuTArN6uwddOntH3vqaGBFueclOtiCaAsCelroz8UYFuEIRr27mY0deX75C60acB+44tOwWFFrBw=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Thu, 24 Dec 2026 15:16:16 +0100</pubDate>
             <sparkle:version>202612241515</sparkle:version>
@@ -29,23 +43,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.5.1/myTimeTracker-0.5.1.zip" length="3948513" type="application/octet-stream" sparkle:edSignature="apgiyuRx/fJgmRGiSXLmub8qiIhGOOrZDaOpgBYjNT8lSjEvWtXjq+39A0LurZd0ftU2/P689GyCQoS85E7xAg=="/>
-        </item>
-        <item>
-            <title>0.5.0</title>
-            <pubDate>Thu, 24 Dec 2026 14:06:47 +0100</pubDate>
-            <sparkle:version>202612241406</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>myTimeTracker 0.5.0</h2>
-<ul>
-  <li><strong>Mes tâches en colonnes</strong> : une colonne par statut Jira (Backlog, Développement…), dans l'ordre de votre tableau s'il est choisi dans les réglages.</li>
-  <li><strong>Swimlanes plus lisibles</strong> : les numéros de version apparaissent en capsules, sans icône.</li>
-  <li><strong>Sous-tâches dans l'ordre de Jira</strong> : le même que sur le ticket parent, y compris s'il a été changé à la main.</li>
-  <li><strong>Passage entre « Mes tâches » et « Temps »</strong> : la barre d'outils n'est plus reconstruite à chaque changement de section.</li>
-  <li><strong>Recherche</strong> : elle est maintenant dans la barre latérale des deux sections.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.5.0/myTimeTracker-0.5.0.zip" length="3944037" type="application/octet-stream" sparkle:edSignature="aa1ndP16D1FhymhjrQkaPvG+eM/CEquHssrY4vdVQu1CBCZ21z8vPBzRg6yKZKg7x8s6z1rEey1S4DZRx/k/AQ=="/>
         </item>
     </channel>
 </rss>
