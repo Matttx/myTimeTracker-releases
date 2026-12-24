@@ -3,6 +3,20 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.7.1</title>
+            <pubDate>Thu, 24 Dec 2026 15:52:40 +0100</pubDate>
+            <sparkle:version>202612241552</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.7.1</h2>
+<ul>
+  <li><strong>Semaine</strong> : un vrai calendrier, du lundi au vendredi. Les jours sont côte à côte sur toute la largeur, avec leurs tâches en colonne dessous.</li>
+  <li><strong>Temps</strong> : la liste ne montre plus que les tâches estimées et arrivées au moins en « Analyse et conception ». « Mes tâches » les montre toujours toutes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.1/myTimeTracker-0.7.1.zip" length="4177080" type="application/octet-stream" sparkle:edSignature="Lrs9QQ8/DqRDHgfmyx/awnnm4GWm9h1kIDcExZleWcDkY9fKG95n9VWphDnznathtk9eQOh15FNEDuA16yUUCQ=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Thu, 24 Dec 2026 15:42:40 +0100</pubDate>
             <sparkle:version>202612241542</sparkle:version>
@@ -30,19 +44,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.6.1/myTimeTracker-0.6.1.zip" length="4011986" type="application/octet-stream" sparkle:edSignature="hT8FgWEQSljuTArN6uwddOntH3vqaGBFueclOtiCaAsCelroz8UYFuEIRr27mY0deX75C60acB+44tOwWFFrBw=="/>
-        </item>
-        <item>
-            <title>0.6.0</title>
-            <pubDate>Thu, 24 Dec 2026 15:16:16 +0100</pubDate>
-            <sparkle:version>202612241515</sparkle:version>
-            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<ul>
-<li>Ticket partagé : un bouton dans la barre d'outils (⇧⌘G) liste les sous-tâches du ticket commun à l'équipe (réunions, support, absences…) pour y déclarer du temps. Il n'apparaît pas dans « Mes tâches ».</li>
-<li>Ce ticket se choisit dans Réglages › Tableau, par son identifiant ou son adresse. Ses sous-tâches n'ont pas besoin d'estimation.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.6.0/myTimeTracker-0.6.0.zip" length="4010856" type="application/octet-stream" sparkle:edSignature="BKgBNg+6gqv5ZkfzNcdlK/OHAFz6TzpLZPUugr5IZls2X2UTzQXf/BAA8LNZXy8dJeMTqMZ1AhvBMWp3UrcTDQ=="/>
         </item>
     </channel>
 </rss>
