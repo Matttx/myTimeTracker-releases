@@ -3,6 +3,19 @@
     <channel>
         <title>myTimeTracker</title>
         <item>
+            <title>0.7.4</title>
+            <pubDate>Thu, 24 Dec 2026 16:10:37 +0100</pubDate>
+            <sparkle:version>202612241610</sparkle:version>
+            <sparkle:shortVersionString>0.7.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>myTimeTracker 0.7.4</h2>
+<ul>
+  <li><strong>Jours fériés</strong> : dans « Semaine », les jours fériés français portent leur nom et ne réclament plus de temps manquant.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.4/myTimeTracker-0.7.4.zip" length="4187880" type="application/octet-stream" sparkle:edSignature="ukIoLMJ/G0Z4eBd38zMNStcZNheY1LtysFQGRgzt63GtpUW7K6syDNeBmld/Z3tpwI8aWvDxGLmf3hUUUM68Cg=="/>
+        </item>
+        <item>
             <title>0.7.3</title>
             <pubDate>Thu, 24 Dec 2026 16:08:18 +0100</pubDate>
             <sparkle:version>202612241607</sparkle:version>
@@ -28,20 +41,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.2/myTimeTracker-0.7.2.zip" length="4181110" type="application/octet-stream" sparkle:edSignature="9XM2/i7FCRLLX892vLpO/4XtT8Nhj9JW8QzT96GFbnhH28g1LCKjVXbP0yHCvsLRA67JfPYULEzk98RfL96rBg=="/>
-        </item>
-        <item>
-            <title>0.7.1</title>
-            <pubDate>Thu, 24 Dec 2026 15:52:40 +0100</pubDate>
-            <sparkle:version>202612241552</sparkle:version>
-            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>myTimeTracker 0.7.1</h2>
-<ul>
-  <li><strong>Semaine</strong> : un vrai calendrier, du lundi au vendredi. Les jours sont côte à côte sur toute la largeur, avec leurs tâches en colonne dessous.</li>
-  <li><strong>Temps</strong> : la liste ne montre plus que les tâches estimées et arrivées au moins en « Analyse et conception ». « Mes tâches » les montre toujours toutes.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Matttx/myTimeTracker-releases/releases/download/v0.7.1/myTimeTracker-0.7.1.zip" length="4177080" type="application/octet-stream" sparkle:edSignature="Lrs9QQ8/DqRDHgfmyx/awnnm4GWm9h1kIDcExZleWcDkY9fKG95n9VWphDnznathtk9eQOh15FNEDuA16yUUCQ=="/>
         </item>
     </channel>
 </rss>
